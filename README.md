@@ -1,5 +1,8 @@
 ### How to compile & load
 
+> [!NOTE] 
+> Using Node 26 doesn't work, try using Node 22.
+
 ```sh
 $ git clone https://github.com/oleavr/frida-agent-example.git
 $ cd frida-agent-example/
